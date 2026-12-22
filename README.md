@@ -1,11 +1,10 @@
 # 🚀 ApplyTrack – Job & Internship Application Tracker
-
 **Stay organized. Track progress. Land your next opportunity.**
 
 ApplyTrack is a full-stack web application designed to help students, fresh graduates, and job seekers manage their internship and job applications in one centralized platform.
 
 Instead of juggling spreadsheets, bookmarks, and scattered notes, ApplyTrack provides a structured workspace to organize opportunities, monitor application progress, and keep track of important career milestones.
-
+## HOSTED LINK-https://client-eight-xi-79.vercel.app/
 ---
 
 ## ✨ Features
@@ -228,6 +227,12 @@ Code0 helped streamline development by supporting code generation, debugging, an
 - Exportable application reports.
 
 ---
+Screenshots / Working 
+<img width="1321" height="633" alt="image" src="https://github.com/user-attachments/assets/6b5650dd-ddbc-4567-a16d-0dfcbe4b80b7" />
+<img width="1044" height="500" alt="image" src="https://github.com/user-attachments/assets/b3013c42-5a29-4282-9685-e7c7377e27a7" />
+
+
+-----
 
 ## 👩‍💻 Developer
 
